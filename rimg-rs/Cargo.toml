@@ -1,0 +1,23 @@
+[workspace]
+members = [
+    "android-graphics",
+    "android-logcat",
+    "core",
+    "example",
+    "native-lib",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.0.1"
+edition = "2024"
+
+[workspace.dependencies]
+image = "0.25.6"
+thiserror = "2"
+jni = "0.21.1"
+log = "0.4.27"
+
+core = { path = "core", version = "0.0.1" }
+android-logcat = { path = "android-logcat", version = "0.0.1" }
+android-graphics = { path = "android-graphics", version = "0.0.1" }

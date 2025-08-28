@@ -1,0 +1,7 @@
+[package]
+name = "rimg-rs-example"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+core.workspace = true
